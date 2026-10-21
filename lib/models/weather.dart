@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:json_annotation/json_annotation.dart';
 import 'package:weather_app/utils/constants.dart';
-import 'package:weather_icons/weather_icons.dart';
+import 'package:qweather_icons/qweather_icons.dart';
 part 'weather.g.dart';
 
 @JsonSerializable()
@@ -26,35 +26,35 @@ class Weather {
   IconData getIcon() {
     switch (weather[0].description.toLowerCase()) {
       case 'clear sky':
-        return WeatherIcons.day_sunny;
+        return QWeatherIcons.tag_100.iconData;
       case 'few clouds':
-        return WeatherIcons.day_sunny_overcast;
-      case'mostly cloudy':
-        return WeatherIcons.day_cloudy;
+        return QWeatherIcons.tag_102.iconData;
+      case 'mostly cloudy':
+        return QWeatherIcons.tag_103.iconData;
       case 'partly cloudy':
-        return WeatherIcons.day_cloudy_high;
+        return QWeatherIcons.tag_103.iconData;
       case 'overcast clouds':
-        return WeatherIcons.day_sunny_overcast;
+        return QWeatherIcons.tag_104.iconData;
       case 'clear':
-        return WeatherIcons.day_sunny;
+        return QWeatherIcons.tag_100.iconData;
       case 'scattered clouds':
-        return WeatherIcons.day_sunny_overcast;
+        return QWeatherIcons.tag_102.iconData;
       case 'broken clouds':
-        return WeatherIcons.day_cloudy;
+        return QWeatherIcons.tag_101.iconData;
       case 'shower rain':
-        return WeatherIcons.day_rain_mix;
+        return QWeatherIcons.tag_300.iconData;
       case 'rain':
-        return WeatherIcons.day_rain;
+        return QWeatherIcons.tag_399.iconData;
       case 'moderate rain':
-        return WeatherIcons.rain_mix;
+        return QWeatherIcons.tag_306.iconData;
       case 'thunderstorm':
-        return WeatherIcons.day_thunderstorm;
-      case'snow':
-        return WeatherIcons.day_snow;
-      case'mist':
-        return WeatherIcons.day_fog;
+        return QWeatherIcons.tag_302.iconData;
+      case 'snow':
+        return QWeatherIcons.tag_499.iconData;
+      case 'mist':
+        return QWeatherIcons.tag_500.iconData;
       case 'light rain':
-        return WeatherIcons.day_rain_mix;
+        return QWeatherIcons.tag_305.iconData;
       default:
         return Icons.help_outline;
     }
